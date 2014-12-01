@@ -10,8 +10,8 @@ Google will not let a an AddOn be published unless the development is done. That
 3. Create a blank new project.
 ![](https://lh5.googleusercontent.com/-6PLZ1xv_iRw/VHFVOJOeLeI/AAAAAAAAAB0/kyOzN3GzyVE/w984-h553-no/scr3.png)
 **IMPORTANT STEP:**
-4. Make an html file named transguide, no ".html". Clone and/or just copy the google script code into "Code.gs".
-Copy the tansguide.html code into your transguide.html. Click on the "Code.gs" file and save it (Ctrl+S.) Do the same with the html file.
+4. Make html files named just as the ones in the Github repo, sans ".html". Clone and/or just copy the google script code into "Code.gs".
+Copy the html code into the respective html files. Click on the "Code.gs" file and save it (Ctrl+S.) Do the same with each of the html files.
 ![](https://lh6.googleusercontent.com/-CstAzxenKdw/VHFVOtjx0nI/AAAAAAAAABo/SOJEymhBRNo/w984-h553-no/scr4.png)
 5. Go back to the google doc and reload it. The script tab in the browser should close automatically. After five or so seconds, a tab labeled "Sefaria Library" will appear on the doc.
 ![](https://lh5.googleusercontent.com/-aK5TraOvwCg/VHFVOySvipI/AAAAAAAAABw/Aefdq_zae5c/w984-h553-no/scr5.png)
