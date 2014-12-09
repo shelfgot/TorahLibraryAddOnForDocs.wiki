@@ -7,7 +7,7 @@ Google will not let an AddOn be published in the Chrome Web Addon Store unless t
 ![](https://lh6.googleusercontent.com/-d_sBflHONcg/VHFVOFUP7tI/AAAAAAAAABc/PTMPNxWqtcA/w984-h553-no/scr1.png)
 2. Get to the script editor.
 ![](https://lh3.googleusercontent.com/-YQ4-k1i44AQ/VHFVOBpI_zI/AAAAAAAAABk/zuqNffVkU30/w984-h553-no/scr2.png)
-3. Create a blank new project. When prompted, rename it as "Sefaria Library".
+3. Create a blank new project. Ctrl+S or Cmd+S on Mac, and when prompted, rename the project as "Sefaria Library".
 ![](https://lh5.googleusercontent.com/-6PLZ1xv_iRw/VHFVOJOeLeI/AAAAAAAAAB0/kyOzN3GzyVE/w984-h553-no/scr3.png)
 **IMPORTANT STEP:**
 4. Make html files named just as the ones in the Github repo, sans ".html". Clone and/or just copy the google script code into "Code.gs".
