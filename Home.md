@@ -14,5 +14,5 @@ Google will not let an AddOn be published in the Chrome Web Addon Store unless t
 Copy the html code into the respective html files. Click on the "Code.gs" file and save it (Ctrl+S.) Do the same with each of the html files.
 ![](https://lh6.googleusercontent.com/-CstAzxenKdw/VHFVOtjx0nI/AAAAAAAAABo/SOJEymhBRNo/w984-h553-no/scr4.png)
 5. Go back to the google doc and reload it. The script tab in the browser should close automatically. Open the "Addons" tab, conveniently marked "Addons", and after 5-or-so seconds, a tab labeled "Sefaria Library" should appear in the Addons menu.
-![](https://lh5.googleusercontent.com/-aK5TraOvwCg/VHFVOySvipI/AAAAAAAAABw/Aefdq_zae5c/w984-h553-no/scr5.png)
+![](https://lh6.googleusercontent.com/-F0sMVdVN7Ds/VIZrkyS_v0I/AAAAAAAAApU/E2gNHpgyptc/w984-h553-no/scr5.png)
 6. Enjoy!
