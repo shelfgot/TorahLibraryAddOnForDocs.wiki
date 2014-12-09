@@ -7,12 +7,12 @@ Google will not let an AddOn be published in the Chrome Web Addon Store unless t
 ![](https://lh6.googleusercontent.com/-d_sBflHONcg/VHFVOFUP7tI/AAAAAAAAABc/PTMPNxWqtcA/w984-h553-no/scr1.png)
 2. Get to the script editor.
 ![](https://lh3.googleusercontent.com/-YQ4-k1i44AQ/VHFVOBpI_zI/AAAAAAAAABk/zuqNffVkU30/w984-h553-no/scr2.png)
-3. Create a blank new project.
+3. Create a blank new project. When prompted, rename it as "Sefaria Library".
 ![](https://lh5.googleusercontent.com/-6PLZ1xv_iRw/VHFVOJOeLeI/AAAAAAAAAB0/kyOzN3GzyVE/w984-h553-no/scr3.png)
 **IMPORTANT STEP:**
 4. Make html files named just as the ones in the Github repo, sans ".html". Clone and/or just copy the google script code into "Code.gs".
 Copy the html code into the respective html files. Click on the "Code.gs" file and save it (Ctrl+S.) Do the same with each of the html files.
 ![](https://lh6.googleusercontent.com/-CstAzxenKdw/VHFVOtjx0nI/AAAAAAAAABo/SOJEymhBRNo/w984-h553-no/scr4.png)
-5. Go back to the google doc and reload it. The script tab in the browser should close automatically. After five or so seconds, a tab labeled "Sefaria Library" will appear on the doc.
+5. Go back to the google doc and reload it. The script tab in the browser should close automatically. Open the "Addons" tab, conveniently marked "Addons", and after 5-or-so seconds, a tab labeled "Sefaria Library" should appear in the Addons menu.
 ![](https://lh5.googleusercontent.com/-aK5TraOvwCg/VHFVOySvipI/AAAAAAAAABw/Aefdq_zae5c/w984-h553-no/scr5.png)
 6. Enjoy!
