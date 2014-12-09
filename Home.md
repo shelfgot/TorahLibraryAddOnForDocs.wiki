@@ -1,7 +1,7 @@
 # Welcome to the Sefaria (Google Docs) AddOn wiki!
-The Sefaria add on is a [google docs addon](http://googledrive.blogspot.com/2014/03/add-ons.html) for embedding Jewish texts in Google Docs to make it easy to write essays with Jewish texts.
+The Sefaria Add On is a [google docs addon](http://googledrive.blogspot.com/2014/03/add-ons.html) for embedding Jewish texts in Google Docs to make it easy to write essays with Jewish texts, and (maybe soon) upload them to Sefaria!
 ## Deployment
-Google will not let a an AddOn be published unless the development is done. That does not mean that you cannot use the AddOn. 
+Google will not let an AddOn be published in the Chrome Web Addon Store unless the development is done (which it isn't.) That does not mean that you cannot use the Google AddOn if you don't mind getting a bit dirty. 
 ###Setup Instructions
 1. Make a new doc.
 ![](https://lh6.googleusercontent.com/-d_sBflHONcg/VHFVOFUP7tI/AAAAAAAAABc/PTMPNxWqtcA/w984-h553-no/scr1.png)
