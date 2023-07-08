@@ -1,4 +1,4 @@
-# Welcome to the Sefaria (Google Docs) AddOn wiki!
-The Sefaria Add On is a [google docs addon](http://googledrive.blogspot.com/2014/03/add-ons.html) for embedding Jewish texts in Google Docs to make it easy to use Google's suite of document-editing tool with Jewish text integration.
+# Welcome
+Sefaria Library Add-on is a [google docs addon](http://googledrive.blogspot.com/2014/03/add-ons.html) intended to allow for Jewish text integration while using Google's suite of document-editing tools (Google Docs).
 # Under construction
 nothing to see here...
